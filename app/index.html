@@ -1,15 +1,37 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Weeknight Kitchen</title>
+<title>HearthBudget — Household Budget Planner</title>
+<meta name="description" content="HearthBudget helps a household plan its month: a budget planner, an expense tracker, a 50/30/20 calculator, savings goals and ways to save. All data stays in your browser.">
 <link rel="stylesheet" href="style.css">
-<script type="module" src="main.js"></script>
 </head>
 <body>
-<header><a href="#/">Weeknight Kitchen</a></header>
-<main id="app"></main>
-<footer>Six recipes for busy evenings.</footer>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">HearthBudget</a>
+    <p class="tagline">A household budget planner that gives every dollar a job.</p>
+    <nav id="nav" aria-label="Sections">
+      <a href="#/">Dashboard</a>
+      <a href="#/budget">Budget planner</a>
+      <a href="#/tracker">Expense tracker</a>
+      <a href="#/calculator">50/30/20 calculator</a>
+      <a href="#/goals">Savings goals</a>
+      <a href="#/tips">Ways to save</a>
+    </nav>
+  </div>
+</header>
+<main id="view" class="wrap"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>HearthBudget is a demo household budget planner. Figures belong to the fictional Alvarez family, November 2026. Everything you change is saved in this browser only &mdash; there is no account and nothing is uploaded.</p>
+    <p><a href="#/">Dashboard</a> &middot; <a href="#/budget">Budget planner</a> &middot; <a href="#/tracker">Expense tracker</a> &middot; <a href="#/calculator">Calculator</a> &middot; <a href="#/goals">Goals</a> &middot; <a href="#/tips">Ways to save</a></p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
 </body>
 </html>

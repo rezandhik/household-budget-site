@@ -1,5 +1,1 @@
-[
-  { "file": "1-recipes.jpg", "path": "#/", "viewport": { "width": 1280, "height": 800 } },
-  { "file": "2-recipe.jpg", "path": "#/recipe/lemon-chickpea-pasta", "viewport": { "width": 1280, "height": 800 } },
-  { "file": "3-recipe-phone.jpg", "path": "#/recipe/black-bean-tacos", "viewport": { "width": 390, "height": 844 } }
-]
+[{"file":"1-dashboard.jpg","path":"#/","viewport":{"height":800,"width":1280}},{"file":"2-tracker.jpg","path":"#/tracker","viewport":{"height":800,"width":1280}},{"file":"3-calculator-phone.jpg","path":"#/calculator","viewport":{"height":844,"width":390}}]
