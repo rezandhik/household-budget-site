@@ -1,4 +1,10 @@
 # HearthBudget — Household Budget Planner
+[![make.fun - best-household-budget-site-20261126-1457](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+[![rank](https://make.fun/badge/best-household-budget-site-20261126-1457/rezandhik/household-budget-site/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457/leaderboard)
+[![reward](https://make.fun/badge/best-household-budget-site-20261126-1457/rezandhik/household-budget-site/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+
+Bounty page: https://make.fun/bounty/best-household-budget-site-20261126-1457
+
 
 Entry for make.fun `best-household-budget-site-20261126-1457`: a working household
 budget site that runs offline in a desktop or phone browser from static files.
